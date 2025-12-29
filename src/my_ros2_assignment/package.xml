@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+            schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+
+  <name>my_ros2_assignment</name>
+  <version>0.0.0</version>
+  <description>ROS2 MoveIt2 GUI-based robot arm control assignment</description>
+
+  <maintainer email="lxxnxdlxnx@todo.todo">lxxnxdlxnx</maintainer>
+  <license>Apache License 2.0</license>
+
+  <!-- Python ROS2 -->
+  <depend>rclpy</depend>
+
+  <!-- ROS messages -->
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+
+  <!-- MoveIt -->
+  <depend>moveit_commander</depend>
+
+  <!-- ⭐️ rosidl (Service / Message generation 필수) -->
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+  <build_depend>rosidl_default_runtime</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- ⭐️ 인터페이스 패키지 선언 (필수) -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <!-- Test -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+
+</package>
+
